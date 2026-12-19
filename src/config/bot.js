@@ -93,7 +93,7 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
+      primary: "#475ADA",
       secondary: "#2F3136",
 
       // Standard status colors for success/error/warning/info messages.
@@ -172,10 +172,10 @@ export const botConfig = {
     startingBalance: 0,
 
     // Maximum bank amount before upgrades (if upgrades are used).
-    baseBankCapacity: 100000,
+    baseBankCapacity: 999999,
 
     // Daily reward amount.
-    dailyAmount: 100,
+    dailyAmount: 10,
 
     // Work command random payout range.
     workMin: 10,
@@ -294,7 +294,7 @@ export const botConfig = {
     announcementChannel: null,
 
     // Timezone used to calculate birthday dates.
-    timezone: "UTC",
+    timezone: "UTC+7",
   },
 
   // =========================
